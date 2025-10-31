@@ -1,6 +1,9 @@
 
 # 🎨 CSS Project – Button Showcase (TailwindCSS + Font Awesome)
 
+[live@](https://vscssproject.netlify.app/)
+
+
 This project is a **TailwindCSS-based UI showcase** that demonstrates a collection of stylish and interactive buttons with various color schemes, gradients, borders, and icons.  
 It uses **Font Awesome** for icons and **TailwindCSS CDN** for styling.
 
@@ -28,3 +31,5 @@ It uses **Font Awesome** for icons and **TailwindCSS CDN** for styling.
 | **Font Awesome (via CDN)** | For icons such as link, star, play, and cart |
 
 ![img](./csspic.png)
+
+
